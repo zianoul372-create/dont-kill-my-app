@@ -1,4 +1,5 @@
----
+---open karo
+
 manufacturer:
     - general
 ---
